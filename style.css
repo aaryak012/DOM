@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.question-box {
+    background: #fff;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.result {
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px dashed #ccc;
+    background: #fafafa;
+}
+
+.pass {
+    border-color: green;
+    background-color: #e6ffed;
+    color: #24292e;
+}
+
+.fail {
+    border-color: red;
+    background-color: #ffeef0;
+    color: #b31d28;
+}
